@@ -6,3 +6,4 @@ java -cp "Xerces-J-bin.2.12.1/xerces-2_12_1/xml-apis.jar;Xerces-J-bin.2.12.1/xer
 ### <h2>Comando per la generazione del documento HTML di output tramite il processore XSLT Saxon </h2>
 java -jar ./SaxonHE10-3J/saxon-he-10.3.jar -s:diario.xml -xsl:progetto.xsl -o:risposta.html
 
+To get the program running, the two Xerces folders must be unzipped.
